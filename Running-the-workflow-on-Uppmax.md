@@ -25,7 +25,7 @@ The `5.0` version of the eggNOG database is installed in a central location on U
 mkdir resources/eggnog-mapper
 ln -s /sw/data/eggNOG/5.0/eggnog.db resources/eggnog-mapper/eggnog.db
 ln -s /sw/data/eggNOG/5.0/eggnog_proteins.dmnd resources/eggnog-mapper/eggnog_proteins.dmnd
-head -1 /sw/data/eggNOG/eggNOG-5.0-install-README.md > resources/eggnog-mapper/eggnog.version
+head -1 /sw/data/eggNOG/eggNOG_data-5.0_install-README.md > resources/eggnog-mapper/eggnog.version
 touch resources/eggnog-mapper/download.log
 ```
 
