@@ -49,12 +49,12 @@ For `kraken` there are a number of databases installed under `/sw/data/Kraken2`.
 
 ```bash
 mkdir -p resources/kraken/standard
-ln -s /sw/data/Kraken2/latest/*.k2d resources/kraken/standard/
+ln -s /sw/data/Kraken2_data/latest/*.k2d resources/kraken/standard/
 ```
 
 2. From a reproducibility perspective it's essential to keep track of when the index was created, so generate a version file inside your kraken directory by running:
 ```bash
-file /sw/data/Kraken2/latest | egrep -o "[0-9]{8}\-[0-9]{6}" > resources/kraken/standard/kraken.version
+file /sw/data/Kraken2_data/latest | egrep -o "[0-9]{8}\-[0-9]{6}" > resources/kraken/standard/kraken.version
 ```
 
 3. Modify your config file so that it contains:
