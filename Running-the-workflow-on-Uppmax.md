@@ -113,7 +113,7 @@ To use the centrally installed Genome Taxonomy Database (GTDB) release on Uppmax
 
 ```bash
 mkdir -p resources/gtdb
-ln -s /sw/data/GTDB/R04-RS89/rackham/release89/* resources/gtdb/
+ln -s /sw/data/GTDB/R202/rackham/release202/* resources/gtdb/
 ```
 
 Then make sure your config file contains:
