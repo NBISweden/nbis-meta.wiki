@@ -74,8 +74,8 @@ Using any of the other non-standard databases from the central location is also 
 
 ```bash
 mkdir -p resources/kraken/silva
-ln -s /sw/data/Kraken2/latest_silva/*.k2d resources/kraken/silva/
-file /sw/data/Kraken2/latest_silva | egrep -o "[0-9]{8}\-[0-9]{6}" > resources/kraken/silva/kraken.version
+ln -s /sw/data/Kraken2_data/latest_silva/*.k2d resources/kraken/silva/
+file /sw/data/Kraken2_data/latest_silva | egrep -o "[0-9]{8}\-[0-9]{6}" > resources/kraken/silva/kraken.version
 ```
 
 Then update your config file with: 
